@@ -2,7 +2,7 @@
 
 中文 · [English](README.en.md)
 
-把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。
+把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **63 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
 
 这不是名人扮演，也不是语录合集。每个 Skill 只保留三样东西：
 
@@ -10,53 +10,103 @@
 2. **行动清单**：落到具体任务时怎么做；
 3. **边界**：这套方法什么时候不适用、容易误用在哪里。
 
-## 首批 Skills
+## 蒸馏工具（1）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
-| [person-distiller](skills/person-distiller/SKILL.md) | 蒸馏方法本身 | 把任何公开人物蒸馏成一个新 Skill |
-| [steve-jobs-product](skills/steve-jobs-product/SKILL.md) | Steve Jobs | 产品取舍、极简设计、发布叙事 |
-| [elon-musk-first-principles](skills/elon-musk-first-principles/SKILL.md) | Elon Musk | 第一性原理、成本拆解、工程攻坚 |
+| [person-distiller](skills/person-distiller/SKILL.md) | 蒸馏器 | 把任何公开人物蒸馏成新 Skill |
+
+## 财经投资（12）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
 | [warren-buffett-value-investing](skills/warren-buffett-value-investing/SKILL.md) | Warren Buffett | 价值投资、能力圈、安全边际 |
-| [charlie-munger-mental-models](skills/charlie-munger-mental-models/SKILL.md) | Charlie Munger | 多元思维模型、逆向思考、避错 |
-| [jeff-bezos-customer-obsession](skills/jeff-bezos-customer-obsession/SKILL.md) | Jeff Bezos | 客户至上、长期主义、机制设计 |
-| [ray-dalio-principles](skills/ray-dalio-principles/SKILL.md) | Ray Dalio | 原则化决策、痛苦+反思、系统化复盘 |
-| [paul-graham-startups](skills/paul-graham-startups/SKILL.md) | Paul Graham | 创业想法、做用户真正想要的东西 |
-| [naval-ravikant-leverage](skills/naval-ravikant-leverage/SKILL.md) | Naval Ravikant | 杠杆、专长、财富与自由 |
-| [wang-yangming-unity-of-knowledge-action](skills/wang-yangming-unity-of-knowledge-action/SKILL.md) | 王阳明 | 知行合一、事上磨练 |
-| [zeng-guofan-discipline](skills/zeng-guofan-discipline/SKILL.md) | 曾国藩 | 笨功夫、自律、选人用人 |
-| [ren-zhengfei-management](skills/ren-zhengfei-management/SKILL.md) | 任正非 | 经营、组织、危机管理 |
-| [zhang-yiming-product-org](skills/zhang-yiming-product-org/SKILL.md) | 张一鸣 | 产品、增长、组织效率 |
+| [charlie-munger-mental-models](skills/charlie-munger-mental-models/SKILL.md) | Charlie Munger | 多元思维模型、逆向思考 |
+| [ray-dalio-principles](skills/ray-dalio-principles/SKILL.md) | Ray Dalio | 原则、痛苦+反思、复盘 |
 | [dan-bin-long-term-growth](skills/dan-bin-long-term-growth/SKILL.md) | 但斌 | 时间的玫瑰、长期成长投资 |
 | [duan-yongping-value-investing](skills/duan-yongping-value-investing/SKILL.md) | 段永平 | 本分、商业模式与企业文化 |
 | [zhang-lei-long-term-value](skills/zhang-lei-long-term-value/SKILL.md) | 张磊 | 长期结构性价值投资 |
 | [qiu-guolu-simple-investing](skills/qiu-guolu-simple-investing/SKILL.md) | 邱国鹭 | 估值、品质、时机 |
 | [li-lu-value-investing](skills/li-lu-value-investing/SKILL.md) | 李录 | 文明、现代化与价值投资 |
-| [albert-einstein-curiosity](skills/albert-einstein-curiosity/SKILL.md) | Albert Einstein | 好奇心、思想实验 |
-| [leonardo-da-vinci-creativity](skills/leonardo-da-vinci-creativity/SKILL.md) | Leonardo da Vinci | 观察、跨学科创造 |
-| [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.md) | 李小龙 | 适应、自我表达 |
-| [lei-jun-product-value](skills/lei-jun-product-value/SKILL.md) | 雷军 | 性价比、用户口碑 |
-| [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.md) | 孙子 | 竞争策略、知己知彼 |
+| [howard-marks-market-cycles](skills/howard-marks-market-cycles/SKILL.md) | Howard Marks | 周期、第二层思维 |
+| [peter-lynch-investing](skills/peter-lynch-investing/SKILL.md) | Peter Lynch | 投资你所了解的 |
+| [george-soros-reflexivity](skills/george-soros-reflexivity/SKILL.md) | George Soros | 反身性、宏观交易 |
+| [jim-simons-quantitative](skills/jim-simons-quantitative/SKILL.md) | Jim Simons | 量化、数据驱动 |
+
+## 科技与产品（13）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [steve-jobs-product](skills/steve-jobs-product/SKILL.md) | Steve Jobs | 产品专注、极简设计 |
+| [elon-musk-first-principles](skills/elon-musk-first-principles/SKILL.md) | Elon Musk | 第一性原理、成本拆解 |
+| [jeff-bezos-customer-obsession](skills/jeff-bezos-customer-obsession/SKILL.md) | Jeff Bezos | 客户至上、机制设计 |
+| [paul-graham-startups](skills/paul-graham-startups/SKILL.md) | Paul Graham | 创业想法、冷启动 |
+| [zhang-yiming-product-org](skills/zhang-yiming-product-org/SKILL.md) | 张一鸣 | 产品、增长、组织效率 |
 | [jensen-huang-accelerated-computing](skills/jensen-huang-accelerated-computing/SKILL.md) | 黄仁勋 | 加速计算、AI 平台 |
 | [bill-gates-software-systems](skills/bill-gates-software-systems/SKILL.md) | Bill Gates | 软件平台、系统性慈善 |
-| [richard-feynman-learning](skills/richard-feynman-learning/SKILL.md) | Richard Feynman | 学习、费曼技巧 |
-| [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.md) | Daniel Kahneman | 决策、认知偏见 |
-| [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.md) | Nassim Taleb | 反脆弱、风险 |
-| [marie-curie-scientific-focus](skills/marie-curie-scientific-focus/SKILL.md) | Marie Curie | 科学专注 |
-| [nikola-tesla-invention](skills/nikola-tesla-invention/SKILL.md) | Nikola Tesla | 发明、系统思维 |
-| [walt-disney-story-experience](skills/walt-disney-story-experience/SKILL.md) | Walt Disney | 故事、体验 |
+| [pony-ma-product-connection](skills/pony-ma-product-connection/SKILL.md) | 马化腾 | 产品、连接 |
+| [wang-xing-long-term](skills/wang-xing-long-term/SKILL.md) | 王兴 | 长期、无限游戏 |
+| [satya-nadella-growth-mindset](skills/satya-nadella-growth-mindset/SKILL.md) | Satya Nadella | 成长型思维、文化转型 |
+| [tim-cook-operations](skills/tim-cook-operations/SKILL.md) | Tim Cook | 运营、供应链 |
+| [reed-hastings-culture](skills/reed-hastings-culture/SKILL.md) | Reed Hastings | 人才密度、企业文化 |
+| [brian-chesky-design-founder](skills/brian-chesky-design-founder/SKILL.md) | Brian Chesky | 设计驱动、创始人模式 |
+
+## 商业与经营（11）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [ren-zhengfei-management](skills/ren-zhengfei-management/SKILL.md) | 任正非 | 经营、组织、危机管理 |
+| [lei-jun-product-value](skills/lei-jun-product-value/SKILL.md) | 雷军 | 性价比、用户口碑 |
 | [sam-walton-retail](skills/sam-walton-retail/SKILL.md) | Sam Walton | 零售、成本 |
-| [howard-marks-market-cycles](skills/howard-marks-market-cycles/SKILL.md) | Howard Marks | 周期、第二层思维 |
+| [richard-liu-supply-chain](skills/richard-liu-supply-chain/SKILL.md) | 刘强东 | 供应链、成本效率体验 |
+| [dong-mingzhu-manufacturing](skills/dong-mingzhu-manufacturing/SKILL.md) | 董明珠 | 制造、品质 |
+| [cao-dewang-industry-focus](skills/cao-dewang-industry-focus/SKILL.md) | 曹德旺 | 实业、专注 |
+| [fan-li-business-retreat](skills/fan-li-business-retreat/SKILL.md) | 范蠡 | 商业、进退 |
+| [hu-xueyan-business-integrity](skills/hu-xueyan-business-integrity/SKILL.md) | 胡雪岩 | 商道、诚信 |
+| [yu-minhong-resilience-education](skills/yu-minhong-resilience-education/SKILL.md) | 俞敏洪 | 逆境、教育创业 |
+| [zhang-ruimin-management](skills/zhang-ruimin-management/SKILL.md) | 张瑞敏 | 管理创新、用户时代 |
+| [henry-ford-mass-production](skills/henry-ford-mass-production/SKILL.md) | Henry Ford | 大规模生产、降本 |
+
+## 古典思想（13）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [wang-yangming-unity-of-knowledge-action](skills/wang-yangming-unity-of-knowledge-action/SKILL.md) | 王阳明 | 知行合一、事上磨练 |
+| [zeng-guofan-discipline](skills/zeng-guofan-discipline/SKILL.md) | 曾国藩 | 笨功夫、自律、选人用人 |
 | [confucius-self-cultivation](skills/confucius-self-cultivation/SKILL.md) | 孔子 | 修身、教育 |
 | [laozi-wu-wei](skills/laozi-wu-wei/SKILL.md) | 老子 | 无为、以柔克刚 |
 | [zhuge-liang-strategy-org](skills/zhuge-liang-strategy-org/SKILL.md) | 诸葛亮 | 谋略、组织 |
 | [su-shi-resilience](skills/su-shi-resilience/SKILL.md) | 苏轼 | 逆境、豁达 |
-| [fan-li-business-retreat](skills/fan-li-business-retreat/SKILL.md) | 范蠡 | 商业、进退 |
-| [pony-ma-product-connection](skills/pony-ma-product-connection/SKILL.md) | 马化腾 | 产品、连接 |
-| [wang-xing-long-term](skills/wang-xing-long-term/SKILL.md) | 王兴 | 长期、无限游戏 |
-| [richard-liu-supply-chain](skills/richard-liu-supply-chain/SKILL.md) | 刘强东 | 供应链、成本效率体验 |
-| [dong-mingzhu-manufacturing](skills/dong-mingzhu-manufacturing/SKILL.md) | 董明珠 | 制造、品质 |
-| [cao-dewang-industry-focus](skills/cao-dewang-industry-focus/SKILL.md) | 曹德旺 | 实业、专注 |
+| [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.md) | 孙子 | 竞争策略、知己知彼 |
+| [mencius-benevolence](skills/mencius-benevolence/SKILL.md) | 孟子 | 仁政、浩然之气 |
+| [zhuangzi-freedom](skills/zhuangzi-freedom/SKILL.md) | 庄子 | 逍遥、齐物 |
+| [cao-cao-leadership](skills/cao-cao-leadership/SKILL.md) | 曹操 | 唯才是举、乱世领导 |
+| [socrates-questioning](skills/socrates-questioning/SKILL.md) | 苏格拉底 | 提问、自知无知 |
+| [aristotle-logic-virtue](skills/aristotle-logic-virtue/SKILL.md) | 亚里士多德 | 逻辑、德性中道 |
+| [marcus-aurelius-stoicism](skills/marcus-aurelius-stoicism/SKILL.md) | Marcus Aurelius | 斯多葛、自制 |
+
+## 科学、创造与学习（8）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [albert-einstein-curiosity](skills/albert-einstein-curiosity/SKILL.md) | Albert Einstein | 好奇心、思想实验 |
+| [leonardo-da-vinci-creativity](skills/leonardo-da-vinci-creativity/SKILL.md) | Leonardo da Vinci | 观察、跨学科创造 |
+| [marie-curie-scientific-focus](skills/marie-curie-scientific-focus/SKILL.md) | Marie Curie | 科学专注 |
+| [nikola-tesla-invention](skills/nikola-tesla-invention/SKILL.md) | Nikola Tesla | 发明、系统思维 |
+| [walt-disney-story-experience](skills/walt-disney-story-experience/SKILL.md) | Walt Disney | 故事、体验 |
+| [richard-feynman-learning](skills/richard-feynman-learning/SKILL.md) | Richard Feynman | 学习、费曼技巧 |
+| [alan-turing-computation](skills/alan-turing-computation/SKILL.md) | Alan Turing | 计算、机器智能 |
+| [charles-darwin-evolution](skills/charles-darwin-evolution/SKILL.md) | Charles Darwin | 进化、适应 |
+
+## 决策、人生与自我提升（5）
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [naval-ravikant-leverage](skills/naval-ravikant-leverage/SKILL.md) | Naval Ravikant | 杠杆、专长、自由 |
+| [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.md) | 李小龙 | 适应、自我表达 |
+| [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.md) | Daniel Kahneman | 决策、认知偏见 |
+| [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.md) | Nassim Taleb | 反脆弱、风险 |
+| [kobe-bryant-mamba](skills/kobe-bryant-mamba/SKILL.md) | Kobe Bryant | 曼巴精神、极致训练 |
 
 每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
 
