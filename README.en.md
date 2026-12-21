@@ -27,6 +27,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [zeng-guofan-discipline](skills/zeng-guofan-discipline/SKILL.en.md) | Zeng Guofan | Diligence, self-discipline, judging people |
 | [ren-zhengfei-management](skills/ren-zhengfei-management/SKILL.en.md) | Ren Zhengfei | Management, organization, crisis |
 | [zhang-yiming-product-org](skills/zhang-yiming-product-org/SKILL.en.md) | Zhang Yiming | Product, growth, organizational efficiency |
+| [dan-bin-long-term-growth](skills/dan-bin-long-term-growth/SKILL.en.md) | Dan Bin | The rose of time, long-term growth investing |
+| [duan-yongping-value-investing](skills/duan-yongping-value-investing/SKILL.en.md) | Duan Yongping | Integrity, business model and culture |
+| [zhang-lei-long-term-value](skills/zhang-lei-long-term-value/SKILL.en.md) | Zhang Lei | Long-term structural value investing |
+| [qiu-guolu-simple-investing](skills/qiu-guolu-simple-investing/SKILL.en.md) | Qiu Guolu | Valuation, quality, timing |
+| [li-lu-value-investing](skills/li-lu-value-investing/SKILL.en.md) | Li Lu | Civilization, modernization, value investing |
 
 Chinese versions live next to each English file as `SKILL.md`.
 

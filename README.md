@@ -27,6 +27,11 @@
 | [zeng-guofan-discipline](skills/zeng-guofan-discipline/SKILL.md) | 曾国藩 | 笨功夫、自律、选人用人 |
 | [ren-zhengfei-management](skills/ren-zhengfei-management/SKILL.md) | 任正非 | 经营、组织、危机管理 |
 | [zhang-yiming-product-org](skills/zhang-yiming-product-org/SKILL.md) | 张一鸣 | 产品、增长、组织效率 |
+| [dan-bin-long-term-growth](skills/dan-bin-long-term-growth/SKILL.md) | 但斌 | 时间的玫瑰、长期成长投资 |
+| [duan-yongping-value-investing](skills/duan-yongping-value-investing/SKILL.md) | 段永平 | 本分、商业模式与企业文化 |
+| [zhang-lei-long-term-value](skills/zhang-lei-long-term-value/SKILL.md) | 张磊 | 长期结构性价值投资 |
+| [qiu-guolu-simple-investing](skills/qiu-guolu-simple-investing/SKILL.md) | 邱国鹭 | 估值、品质、时机 |
+| [li-lu-value-investing](skills/li-lu-value-investing/SKILL.md) | 李录 | 文明、现代化与价值投资 |
 
 每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
 
