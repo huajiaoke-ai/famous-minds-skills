@@ -12,7 +12,7 @@
 <p align="center">
   <a href="README.md"><img alt="中文" src="https://img.shields.io/badge/lang-中文-red"></a>
   <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/lang-English-blue"></a>
-  <a href="https://github.com/chinallj88/famous-minds-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social"></a>
+  <a href="https://github.com/huajiaoke-ai/famous-minds-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/huajiaoke-ai/famous-minds-skills?style=social"></a>
   <img alt="Skills" src="https://img.shields.io/badge/skills-103-brightgreen">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange"></a>
