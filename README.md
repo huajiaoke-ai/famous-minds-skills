@@ -1,0 +1,67 @@
+# Famous Minds Skills · 名人思维蒸馏库
+
+中文 · [English](README.en.md)
+
+把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。
+
+这不是名人扮演，也不是语录合集。每个 Skill 只保留三样东西：
+
+1. **判断框架**：他看问题时先看什么；
+2. **行动清单**：落到具体任务时怎么做；
+3. **边界**：这套方法什么时候不适用、容易误用在哪里。
+
+## 首批 Skills
+
+| Skill | 蒸馏对象 | 适合解决的问题 |
+|---|---|---|
+| [person-distiller](skills/person-distiller/SKILL.md) | 蒸馏方法本身 | 把任何公开人物蒸馏成一个新 Skill |
+| [steve-jobs-product](skills/steve-jobs-product/SKILL.md) | Steve Jobs | 产品取舍、极简设计、发布叙事 |
+| [elon-musk-first-principles](skills/elon-musk-first-principles/SKILL.md) | Elon Musk | 第一性原理、成本拆解、工程攻坚 |
+| [warren-buffett-value-investing](skills/warren-buffett-value-investing/SKILL.md) | Warren Buffett | 价值投资、能力圈、安全边际 |
+| [charlie-munger-mental-models](skills/charlie-munger-mental-models/SKILL.md) | Charlie Munger | 多元思维模型、逆向思考、避错 |
+| [jeff-bezos-customer-obsession](skills/jeff-bezos-customer-obsession/SKILL.md) | Jeff Bezos | 客户至上、长期主义、机制设计 |
+| [ray-dalio-principles](skills/ray-dalio-principles/SKILL.md) | Ray Dalio | 原则化决策、痛苦+反思、系统化复盘 |
+| [paul-graham-startups](skills/paul-graham-startups/SKILL.md) | Paul Graham | 创业想法、做用户真正想要的东西 |
+| [naval-ravikant-leverage](skills/naval-ravikant-leverage/SKILL.md) | Naval Ravikant | 杠杆、专长、财富与自由 |
+| [wang-yangming-unity-of-knowledge-action](skills/wang-yangming-unity-of-knowledge-action/SKILL.md) | 王阳明 | 知行合一、事上磨练 |
+| [zeng-guofan-discipline](skills/zeng-guofan-discipline/SKILL.md) | 曾国藩 | 笨功夫、自律、选人用人 |
+| [ren-zhengfei-management](skills/ren-zhengfei-management/SKILL.md) | 任正非 | 经营、组织、危机管理 |
+| [zhang-yiming-product-org](skills/zhang-yiming-product-org/SKILL.md) | 张一鸣 | 产品、增长、组织效率 |
+
+每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
+
+## 怎么用
+
+把某个 `SKILL.md` 放进你的 Agent 的 skills 目录，或直接把文件内容贴进对话，然后这样提问：
+
+```text
+用 steve-jobs-product 这个 skill，帮我砍掉这个小游戏一半的功能，只留最核心的体验。
+```
+
+```text
+用 charlie-munger-mental-models 逆向检查一下：这个项目怎样做一定会失败？
+```
+
+```text
+用 person-distiller，把「某位公开人物」蒸馏成一个新 skill，先列公开来源，再提炼框架。
+```
+
+## 蒸馏标准
+
+一个合格的名人 Skill 必须同时满足：
+
+- **有来源**：只用公开演讲、著作、访谈、股东信、博客等可查资料，不编造语录；
+- **可执行**：能变成检查清单、提问顺序和输出格式，而不是口号；
+- **可证伪**：写清适用边界和反例，避免把名人当万能答案；
+- **不冒充**：不声称本人背书，不模拟本人发言，不复制受版权保护的长段原文；
+- **可复用**：换一个同类问题，框架仍然成立。
+
+新 Skill 请从 [templates/SKILL.template.md](templates/SKILL.template.md)（英文模板 [SKILL.template.en.md](templates/SKILL.template.en.md)）开始，中英文双语提交，并遵循 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 免责声明
+
+本仓库为学习与研究用途的思想方法整理，与所涉人物及其公司、基金会无任何隶属或背书关系。投资类 Skill 不构成投资建议。所有内容均为对公开资料的概括与再组织，如有权利问题请提 Issue 处理。
+
+## License
+
+MIT
