@@ -10,40 +10,55 @@
       <stop offset="1" stop-color="#2dd4bf"/>
     </linearGradient>
   </defs>
-  <style>
-    .drift-a { animation: driftA 9s ease-in-out infinite alternate; }
-    .drift-b { animation: driftB 11s ease-in-out infinite alternate; }
-    .pulse { animation: pulse 3.2s ease-in-out infinite alternate; }
-    .pulse-slow { animation: pulse 4.6s ease-in-out infinite alternate-reverse; }
-    .flow { stroke-dasharray: 6 8; animation: flow 2.4s linear infinite; }
-    .fade-up { animation: fadeUp 1.2s ease-out both; }
-    .fade-up-2 { animation: fadeUp 1.2s ease-out 0.25s both; }
-    .fade-up-3 { animation: fadeUp 1.2s ease-out 0.5s both; }
-    @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(8px,-10px); } }
-    @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-9px,8px); } }
-    @keyframes pulse { from { opacity: 0.45; } to { opacity: 1; } }
-    @keyframes flow { from { stroke-dashoffset: 28; } to { stroke-dashoffset: 0; } }
-    @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-  </style>
   <rect width="1280" height="420" fill="url(#bg)"/>
-  <g class="drift-a flow" stroke="#2dd4bf" stroke-opacity="0.4" stroke-width="1.5">
-    <line x1="120" y1="90" x2="230" y2="150"/><line x1="230" y1="150" x2="160" y2="260"/>
-    <line x1="230" y1="150" x2="330" y2="90"/><line x1="330" y1="90" x2="400" y2="200"/>
-    <line x1="160" y1="260" x2="300" y2="320"/><line x1="300" y1="320" x2="400" y2="200"/>
-    <line x1="880" y1="200" x2="980" y2="320"/><line x1="980" y1="320" x2="1120" y2="260"/>
-    <line x1="880" y1="200" x2="950" y2="90"/><line x1="950" y1="90" x2="1050" y2="150"/>
-    <line x1="1050" y1="150" x2="1120" y2="260"/><line x1="1050" y1="150" x2="1160" y2="90"/>
+  <g fill="#ffffff">
+    <circle cx="90" cy="50" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="480" cy="60" r="2"><animate attributeName="opacity" values="1;0.2;1" dur="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="800" cy="45" r="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="1210" cy="330" r="2"><animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="360" r="2"><animate attributeName="opacity" values="0.25;1;0.25" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="640" cy="380" r="2"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite"/></circle>
   </g>
-  <g class="drift-b pulse" fill="#f59e0b">
-    <circle cx="120" cy="90" r="6"/><circle cx="330" cy="90" r="5"/><circle cx="300" cy="320" r="6"/>
-    <circle cx="950" cy="90" r="5"/><circle cx="1120" cy="260" r="6"/><circle cx="1160" cy="90" r="5"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 22,-26; 0,0" dur="7s" repeatCount="indefinite"/>
+    <g stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" values="28;0" dur="1.6s" repeatCount="indefinite"/>
+      <line x1="120" y1="90" x2="230" y2="150"/><line x1="230" y1="150" x2="160" y2="260"/>
+      <line x1="230" y1="150" x2="330" y2="90"/><line x1="330" y1="90" x2="400" y2="200"/>
+      <line x1="160" y1="260" x2="300" y2="320"/><line x1="300" y1="320" x2="400" y2="200"/>
+    </g>
+    <g fill="#f59e0b">
+      <circle cx="120" cy="90" r="7"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.8s" repeatCount="indefinite"/></circle>
+      <circle cx="330" cy="90" r="6"><animate attributeName="opacity" values="1;0.5;1" dur="3.3s" repeatCount="indefinite"/></circle>
+      <circle cx="300" cy="320" r="7"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></circle>
+    </g>
+    <g fill="#2dd4bf">
+      <circle cx="230" cy="150" r="9"><animate attributeName="r" values="8;11;8" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="160" cy="260" r="6"/>
+      <circle cx="400" cy="200" r="7"><animate attributeName="opacity" values="1;0.5;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
   </g>
-  <g class="drift-a pulse-slow" fill="#2dd4bf">
-    <circle cx="230" cy="150" r="8"/><circle cx="160" cy="260" r="5"/><circle cx="400" cy="200" r="6"/>
-    <circle cx="880" cy="200" r="6"/><circle cx="980" cy="320" r="5"/><circle cx="1050" cy="150" r="8"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; -24,20; 0,0" dur="8s" repeatCount="indefinite"/>
+    <g stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="6 8">
+      <animate attributeName="stroke-dashoffset" values="0;28" dur="1.6s" repeatCount="indefinite"/>
+      <line x1="880" y1="200" x2="980" y2="320"/><line x1="980" y1="320" x2="1120" y2="260"/>
+      <line x1="880" y1="200" x2="950" y2="90"/><line x1="950" y1="90" x2="1050" y2="150"/>
+      <line x1="1050" y1="150" x2="1120" y2="260"/><line x1="1050" y1="150" x2="1160" y2="90"/>
+    </g>
+    <g fill="#f59e0b">
+      <circle cx="950" cy="90" r="6"><animate attributeName="opacity" values="1;0.5;1" dur="3s" repeatCount="indefinite"/></circle>
+      <circle cx="1120" cy="260" r="7"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.5s" repeatCount="indefinite"/></circle>
+      <circle cx="1160" cy="90" r="6"/>
+    </g>
+    <g fill="#2dd4bf">
+      <circle cx="880" cy="200" r="7"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="980" cy="320" r="6"/>
+      <circle cx="1050" cy="150" r="9"><animate attributeName="r" values="11;8;11" dur="3.2s" repeatCount="indefinite"/></circle>
+    </g>
   </g>
-  <text class="fade-up" x="640" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Famous Minds Skills</text>
-  <text class="fade-up-2" x="640" y="238" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="40" font-weight="700" fill="url(#accent)">名人思维蒸馏库</text>
-  <text class="fade-up-3" x="640" y="302" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#cbd5e1">103 位中外名人的判断框架 · 蒸馏成 AI Agent 可直接调用的 Skill</text>
-  <text class="fade-up-3" x="640" y="344" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">Bilingual (中文 / English) · MIT · SKILL.md ready</text>
+  <text x="640" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" fill="#ffffff">Famous Minds Skills</text>
+  <text x="640" y="238" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="40" font-weight="700" fill="url(#accent)">名人思维蒸馏库</text>
+  <text x="640" y="302" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="25" fill="#cbd5e1">103 位中外名人的判断框架 · 蒸馏成 AI Agent 可直接调用的 Skill</text>
+  <text x="640" y="344" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">Bilingual (中文 / English) · MIT · SKILL.md ready</text>
 </svg>
