@@ -32,6 +32,11 @@
 | [zhang-lei-long-term-value](skills/zhang-lei-long-term-value/SKILL.md) | 张磊 | 长期结构性价值投资 |
 | [qiu-guolu-simple-investing](skills/qiu-guolu-simple-investing/SKILL.md) | 邱国鹭 | 估值、品质、时机 |
 | [li-lu-value-investing](skills/li-lu-value-investing/SKILL.md) | 李录 | 文明、现代化与价值投资 |
+| [albert-einstein-curiosity](skills/albert-einstein-curiosity/SKILL.md) | Albert Einstein | 好奇心、思想实验 |
+| [leonardo-da-vinci-creativity](skills/leonardo-da-vinci-creativity/SKILL.md) | Leonardo da Vinci | 观察、跨学科创造 |
+| [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.md) | 李小龙 | 适应、自我表达 |
+| [lei-jun-product-value](skills/lei-jun-product-value/SKILL.md) | 雷军 | 性价比、用户口碑 |
+| [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.md) | 孙子 | 竞争策略、知己知彼 |
 
 每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
 

@@ -32,6 +32,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [zhang-lei-long-term-value](skills/zhang-lei-long-term-value/SKILL.en.md) | Zhang Lei | Long-term structural value investing |
 | [qiu-guolu-simple-investing](skills/qiu-guolu-simple-investing/SKILL.en.md) | Qiu Guolu | Valuation, quality, timing |
 | [li-lu-value-investing](skills/li-lu-value-investing/SKILL.en.md) | Li Lu | Civilization, modernization, value investing |
+| [albert-einstein-curiosity](skills/albert-einstein-curiosity/SKILL.en.md) | Albert Einstein | Curiosity, thought experiments |
+| [leonardo-da-vinci-creativity](skills/leonardo-da-vinci-creativity/SKILL.en.md) | Leonardo da Vinci | Observation, interdisciplinary creation |
+| [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.en.md) | Bruce Lee | Adaptability, self-expression |
+| [lei-jun-product-value](skills/lei-jun-product-value/SKILL.en.md) | Lei Jun | Value for money, word of mouth |
+| [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.en.md) | Sun Tzu | Competitive strategy |
 
 Chinese versions live next to each English file as `SKILL.md`.
 
