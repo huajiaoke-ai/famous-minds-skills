@@ -2,7 +2,7 @@
 
 中文 · [English](README.en.md)
 
-把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **63 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
+把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **83 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
 
 这不是名人扮演，也不是语录合集。每个 Skill 只保留三样东西：
 
@@ -16,7 +16,7 @@
 |---|---|---|
 | [person-distiller](skills/person-distiller/SKILL.md) | 蒸馏器 | 把任何公开人物蒸馏成新 Skill |
 
-## 财经投资（12）
+## 财经投资（15）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -32,8 +32,11 @@
 | [peter-lynch-investing](skills/peter-lynch-investing/SKILL.md) | Peter Lynch | 投资你所了解的 |
 | [george-soros-reflexivity](skills/george-soros-reflexivity/SKILL.md) | George Soros | 反身性、宏观交易 |
 | [jim-simons-quantitative](skills/jim-simons-quantitative/SKILL.md) | Jim Simons | 量化、数据驱动 |
+| [benjamin-graham-value-investing](skills/benjamin-graham-value-investing/SKILL.md) | Benjamin Graham | 价值投资奠基、安全边际 |
+| [john-templeton-global-investing](skills/john-templeton-global-investing/SKILL.md) | John Templeton | 全球逆向投资 |
+| [chen-guangming-value-investing](skills/chen-guangming-value-investing/SKILL.md) | 陈光明 | 价值投资、逆向 |
 
-## 科技与产品（13）
+## 科技与产品（17）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -50,8 +53,12 @@
 | [tim-cook-operations](skills/tim-cook-operations/SKILL.md) | Tim Cook | 运营、供应链 |
 | [reed-hastings-culture](skills/reed-hastings-culture/SKILL.md) | Reed Hastings | 人才密度、企业文化 |
 | [brian-chesky-design-founder](skills/brian-chesky-design-founder/SKILL.md) | Brian Chesky | 设计驱动、创始人模式 |
+| [sam-altman-ai-startups](skills/sam-altman-ai-startups/SKILL.md) | Sam Altman | AI、创业规模 |
+| [mark-zuckerberg-platforms](skills/mark-zuckerberg-platforms/SKILL.md) | Mark Zuckerberg | 社交平台、长期押注 |
+| [larry-page-moonshots](skills/larry-page-moonshots/SKILL.md) | Larry Page | 登月思维、搜索 |
+| [zhou-hongyi-product-security](skills/zhou-hongyi-product-security/SKILL.md) | 周鸿祎 | 产品、安全思维 |
 
-## 商业与经营（11）
+## 商业与经营（16）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -66,8 +73,13 @@
 | [yu-minhong-resilience-education](skills/yu-minhong-resilience-education/SKILL.md) | 俞敏洪 | 逆境、教育创业 |
 | [zhang-ruimin-management](skills/zhang-ruimin-management/SKILL.md) | 张瑞敏 | 管理创新、用户时代 |
 | [henry-ford-mass-production](skills/henry-ford-mass-production/SKILL.md) | Henry Ford | 大规模生产、降本 |
+| [jack-ma-ecommerce-ecosystem](skills/jack-ma-ecommerce-ecosystem/SKILL.md) | 马云 | 电商生态、使命 |
+| [wang-jianlin-real-estate](skills/wang-jianlin-real-estate/SKILL.md) | 王健林 | 商业地产、执行力 |
+| [zong-qinghou-beverage-channel](skills/zong-qinghou-beverage-channel/SKILL.md) | 宗庆后 | 饮料渠道、实业 |
+| [andrew-carnegie-steel-philanthropy](skills/andrew-carnegie-steel-philanthropy/SKILL.md) | Andrew Carnegie | 钢铁、慈善 |
+| [oprah-winfrey-media-empathy](skills/oprah-winfrey-media-empathy/SKILL.md) | Oprah Winfrey | 媒体、共情 |
 
-## 古典思想（13）
+## 古典思想（16）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -84,8 +96,11 @@
 | [socrates-questioning](skills/socrates-questioning/SKILL.md) | 苏格拉底 | 提问、自知无知 |
 | [aristotle-logic-virtue](skills/aristotle-logic-virtue/SKILL.md) | 亚里士多德 | 逻辑、德性中道 |
 | [marcus-aurelius-stoicism](skills/marcus-aurelius-stoicism/SKILL.md) | Marcus Aurelius | 斯多葛、自制 |
+| [han-feizi-law-governance](skills/han-feizi-law-governance/SKILL.md) | 韩非子 | 法治、组织治理 |
+| [sima-qian-history](skills/sima-qian-history/SKILL.md) | 司马迁 | 史学、记录 |
+| [plato-ideal-forms](skills/plato-ideal-forms/SKILL.md) | 柏拉图 | 理念、理想国 |
 
-## 科学、创造与学习（8）
+## 科学、创造与学习（13）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -97,6 +112,11 @@
 | [richard-feynman-learning](skills/richard-feynman-learning/SKILL.md) | Richard Feynman | 学习、费曼技巧 |
 | [alan-turing-computation](skills/alan-turing-computation/SKILL.md) | Alan Turing | 计算、机器智能 |
 | [charles-darwin-evolution](skills/charles-darwin-evolution/SKILL.md) | Charles Darwin | 进化、适应 |
+| [isaac-newton-laws](skills/isaac-newton-laws/SKILL.md) | Isaac Newton | 定律、巨人肩膀 |
+| [ada-lovelace-computing-vision](skills/ada-lovelace-computing-vision/SKILL.md) | Ada Lovelace | 计算远见 |
+| [qian-xuesen-systems-engineering](skills/qian-xuesen-systems-engineering/SKILL.md) | 钱学森 | 系统工程 |
+| [yuan-longping-hybrid-rice](skills/yuan-longping-hybrid-rice/SKILL.md) | 袁隆平 | 杂交水稻、实干 |
+| [hayao-miyazaki-animation](skills/hayao-miyazaki-animation/SKILL.md) | 宫崎骏 | 动画、匠人精神 |
 
 ## 决策、人生与自我提升（5）
 

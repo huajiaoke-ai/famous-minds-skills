@@ -2,7 +2,7 @@
 
 [中文版](README.md) · English
 
-Agent Skills distilled from the public ideas, decision methods, and working habits of famous thinkers, Chinese and international — ready to drop into an AI agent as `SKILL.md` files. Currently **63 skills** (including 1 distiller), each in Chinese and English, organized by domain below.
+Agent Skills distilled from the public ideas, decision methods, and working habits of famous thinkers, Chinese and international — ready to drop into an AI agent as `SKILL.md` files. Currently **83 skills** (including 1 distiller), each in Chinese and English, organized by domain below.
 
 This is not celebrity role-play and not a quote collection. Each skill keeps only three things:
 
@@ -16,7 +16,7 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 |---|---|---|
 | [person-distiller](skills/person-distiller/SKILL.en.md) | Person Distiller | Turn any public figure into a new skill |
 
-## Finance & Investing (12)
+## Finance & Investing (15)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -32,8 +32,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [peter-lynch-investing](skills/peter-lynch-investing/SKILL.en.md) | Peter Lynch | Invest in what you know |
 | [george-soros-reflexivity](skills/george-soros-reflexivity/SKILL.en.md) | George Soros | Reflexivity, macro trading |
 | [jim-simons-quantitative](skills/jim-simons-quantitative/SKILL.en.md) | Jim Simons | Quantitative, data-driven |
+| [benjamin-graham-value-investing](skills/benjamin-graham-value-investing/SKILL.en.md) | Benjamin Graham | Value investing foundations, margin of safety |
+| [john-templeton-global-investing](skills/john-templeton-global-investing/SKILL.en.md) | John Templeton | Global contrarian investing |
+| [chen-guangming-value-investing](skills/chen-guangming-value-investing/SKILL.en.md) | Chen Guangming | Value investing, contrarianism |
 
-## Technology & Product (13)
+## Technology & Product (17)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -50,8 +53,12 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [tim-cook-operations](skills/tim-cook-operations/SKILL.en.md) | Tim Cook | Operations, supply chain |
 | [reed-hastings-culture](skills/reed-hastings-culture/SKILL.en.md) | Reed Hastings | Talent density, culture |
 | [brian-chesky-design-founder](skills/brian-chesky-design-founder/SKILL.en.md) | Brian Chesky | Design-led, founder mode |
+| [sam-altman-ai-startups](skills/sam-altman-ai-startups/SKILL.en.md) | Sam Altman | AI, startup scale |
+| [mark-zuckerberg-platforms](skills/mark-zuckerberg-platforms/SKILL.en.md) | Mark Zuckerberg | Social platforms, long-term bets |
+| [larry-page-moonshots](skills/larry-page-moonshots/SKILL.en.md) | Larry Page | Moonshot thinking, search |
+| [zhou-hongyi-product-security](skills/zhou-hongyi-product-security/SKILL.en.md) | Zhou Hongyi | Product, security thinking |
 
-## Business & Operations (11)
+## Business & Operations (16)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -66,8 +73,13 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [yu-minhong-resilience-education](skills/yu-minhong-resilience-education/SKILL.en.md) | Yu Minhong | Adversity, education entrepreneurship |
 | [zhang-ruimin-management](skills/zhang-ruimin-management/SKILL.en.md) | Zhang Ruimin | Management innovation, user era |
 | [henry-ford-mass-production](skills/henry-ford-mass-production/SKILL.en.md) | Henry Ford | Mass production, cost reduction |
+| [jack-ma-ecommerce-ecosystem](skills/jack-ma-ecommerce-ecosystem/SKILL.en.md) | Jack Ma | E-commerce ecosystem, mission |
+| [wang-jianlin-real-estate](skills/wang-jianlin-real-estate/SKILL.en.md) | Wang Jianlin | Commercial real estate, execution |
+| [zong-qinghou-beverage-channel](skills/zong-qinghou-beverage-channel/SKILL.en.md) | Zong Qinghou | Beverage channels, industry |
+| [andrew-carnegie-steel-philanthropy](skills/andrew-carnegie-steel-philanthropy/SKILL.en.md) | Andrew Carnegie | Steel, philanthropy |
+| [oprah-winfrey-media-empathy](skills/oprah-winfrey-media-empathy/SKILL.en.md) | Oprah Winfrey | Media, empathy |
 
-## Classical Thought (13)
+## Classical Thought (16)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -84,8 +96,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [socrates-questioning](skills/socrates-questioning/SKILL.en.md) | Socrates | Questioning, knowing ignorance |
 | [aristotle-logic-virtue](skills/aristotle-logic-virtue/SKILL.en.md) | Aristotle | Logic, virtue as the mean |
 | [marcus-aurelius-stoicism](skills/marcus-aurelius-stoicism/SKILL.en.md) | Marcus Aurelius | Stoicism, self-mastery |
+| [han-feizi-law-governance](skills/han-feizi-law-governance/SKILL.en.md) | Han Feizi | Law, organizational governance |
+| [sima-qian-history](skills/sima-qian-history/SKILL.en.md) | Sima Qian | History, record-keeping |
+| [plato-ideal-forms](skills/plato-ideal-forms/SKILL.en.md) | Plato | Forms, the ideal state |
 
-## Science, Creation & Learning (8)
+## Science, Creation & Learning (13)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -97,6 +112,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [richard-feynman-learning](skills/richard-feynman-learning/SKILL.en.md) | Richard Feynman | Learning, Feynman technique |
 | [alan-turing-computation](skills/alan-turing-computation/SKILL.en.md) | Alan Turing | Computation, machine intelligence |
 | [charles-darwin-evolution](skills/charles-darwin-evolution/SKILL.en.md) | Charles Darwin | Evolution, adaptation |
+| [isaac-newton-laws](skills/isaac-newton-laws/SKILL.en.md) | Isaac Newton | Laws, standing on shoulders |
+| [ada-lovelace-computing-vision](skills/ada-lovelace-computing-vision/SKILL.en.md) | Ada Lovelace | Vision of computing |
+| [qian-xuesen-systems-engineering](skills/qian-xuesen-systems-engineering/SKILL.en.md) | Qian Xuesen | Systems engineering |
+| [yuan-longping-hybrid-rice](skills/yuan-longping-hybrid-rice/SKILL.en.md) | Yuan Longping | Hybrid rice, practical work |
+| [hayao-miyazaki-animation](skills/hayao-miyazaki-animation/SKILL.en.md) | Hayao Miyazaki | Animation, craftsmanship |
 
 ## Decisions, Life & Self-Improvement (5)
 
