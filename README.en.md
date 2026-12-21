@@ -1,18 +1,39 @@
-# Famous Minds Skills
+<p align="center">
+  <img src="assets/banner.svg" alt="Famous Minds Skills" width="100%">
+</p>
 
-[中文版](README.md) · English
+<h1 align="center">Famous Minds Skills</h1>
 
-[![GitHub stars](https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social)](https://github.com/chinallj88/famous-minds-skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  <strong>103 famous minds, distilled into Agent Skills you can drop in and use</strong><br>
+  Not celebrity role-play, not a quote collection — only judgment frameworks, action checklists, and boundaries that apply to real problems.
+</p>
 
-If this library helps you, a ⭐ Star is appreciated. Issues suggesting the next mind and PRs adding skills are welcome.
+<p align="center">
+  <a href="README.md"><img alt="中文" src="https://img.shields.io/badge/lang-中文-red"></a>
+  <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/lang-English-blue"></a>
+  <a href="https://github.com/chinallj88/famous-minds-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social"></a>
+  <img alt="Skills" src="https://img.shields.io/badge/skills-103-brightgreen">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange"></a>
+</p>
 
-Agent Skills distilled from the public ideas, decision methods, and working habits of famous thinkers, Chinese and international — ready to drop into an AI agent as `SKILL.md` files. Currently **103 skills** (including 1 distiller), each in Chinese and English, organized by domain below.
+<p align="center">
+  <a href="#-skill-library">📚 Browse the Library</a> ·
+  <a href="#how-to-use">🚀 Quick Start</a> ·
+  <a href="#distillation-standard">🧪 Distillation Standard</a> ·
+  <a href="CONTRIBUTING.md">🤝 Contribute</a>
+</p>
 
-This is not celebrity role-play and not a quote collection. Each skill keeps only three things:
+| 🧠 Judgment Framework | ✅ Action Checklist | 🚧 Boundaries |
+|---|---|---|
+| What this person looks at first | How to apply it to a concrete task | Where the method breaks or gets misused |
 
-1. **Judgment framework** — what this person looks at first;
-2. **Action checklist** — how to apply it to a concrete task;
-3. **Boundaries** — where the method breaks or gets misused.
+> If this library helps you, a ⭐ **Star** is appreciated. Issues suggesting the next mind and PRs adding skills are welcome.
+
+## 📚 Skill Library
+
+Currently **103 skills** (including 1 distiller), each in Chinese (`SKILL.md`) and English (`SKILL.en.md`), organized by domain below.
 
 ## Distillation Tool (1)
 

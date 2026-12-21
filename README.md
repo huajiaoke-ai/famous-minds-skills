@@ -1,18 +1,39 @@
-# Famous Minds Skills · 名人思维蒸馏库
+<p align="center">
+  <img src="assets/banner.svg" alt="Famous Minds Skills · 名人思维蒸馏库" width="100%">
+</p>
 
-中文 · [English](README.en.md)
+<h1 align="center">Famous Minds Skills · 名人思维蒸馏库</h1>
 
-[![GitHub stars](https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social)](https://github.com/chinallj88/famous-minds-skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+<p align="center">
+  <strong>把 103 位中外名人的判断框架，蒸馏成 AI Agent 可以直接调用的 Skill</strong><br>
+  不是名人扮演，不是语录合集 —— 只保留能落到具体问题上的判断方法、行动清单和适用边界。
+</p>
 
-如果这个库对你有用，欢迎点一个 ⭐ Star 支持，也欢迎提 Issue 推荐下一位名人、或 PR 新增 Skill。
+<p align="center">
+  <a href="README.md"><img alt="中文" src="https://img.shields.io/badge/lang-中文-red"></a>
+  <a href="README.en.md"><img alt="English" src="https://img.shields.io/badge/lang-English-blue"></a>
+  <a href="https://github.com/chinallj88/famous-minds-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social"></a>
+  <img alt="Skills" src="https://img.shields.io/badge/skills-103-brightgreen">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow"></a>
+  <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange"></a>
+</p>
 
-把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **103 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
+<p align="center">
+  <a href="#-skill-库">📚 浏览 Skill 库</a> ·
+  <a href="#怎么用">🚀 快速开始</a> ·
+  <a href="#蒸馏标准">🧪 蒸馏标准</a> ·
+  <a href="CONTRIBUTING.md">🤝 参与贡献</a>
+</p>
 
-这不是名人扮演，也不是语录合集。每个 Skill 只保留三样东西：
+| 🧠 判断框架 | ✅ 行动清单 | 🚧 适用边界 |
+|---|---|---|
+| 他看问题时先看什么 | 落到具体任务时怎么做 | 这套方法什么时候不适用 |
 
-1. **判断框架**：他看问题时先看什么；
-2. **行动清单**：落到具体任务时怎么做；
-3. **边界**：这套方法什么时候不适用、容易误用在哪里。
+> 如果这个库对你有用，欢迎点一个 ⭐ **Star** 支持，也欢迎提 Issue 推荐下一位名人、或 PR 新增 Skill。
+
+## 📚 Skill 库
+
+目前共 **103 个 Skill**（含 1 个蒸馏器），每个都有中文版 `SKILL.md` 与英文版 `SKILL.en.md`，按领域分类如下。
 
 ## 蒸馏工具（1）
 
