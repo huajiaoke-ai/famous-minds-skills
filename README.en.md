@@ -2,7 +2,11 @@
 
 [中文版](README.md) · English
 
-Agent Skills distilled from the public ideas, decision methods, and working habits of famous thinkers, Chinese and international — ready to drop into an AI agent as `SKILL.md` files. Currently **83 skills** (including 1 distiller), each in Chinese and English, organized by domain below.
+[![GitHub stars](https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social)](https://github.com/chinallj88/famous-minds-skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+If this library helps you, a ⭐ Star is appreciated. Issues suggesting the next mind and PRs adding skills are welcome.
+
+Agent Skills distilled from the public ideas, decision methods, and working habits of famous thinkers, Chinese and international — ready to drop into an AI agent as `SKILL.md` files. Currently **103 skills** (including 1 distiller), each in Chinese and English, organized by domain below.
 
 This is not celebrity role-play and not a quote collection. Each skill keeps only three things:
 
@@ -16,7 +20,7 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 |---|---|---|
 | [person-distiller](skills/person-distiller/SKILL.en.md) | Person Distiller | Turn any public figure into a new skill |
 
-## Finance & Investing (15)
+## Finance & Investing (18)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -35,8 +39,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [benjamin-graham-value-investing](skills/benjamin-graham-value-investing/SKILL.en.md) | Benjamin Graham | Value investing foundations, margin of safety |
 | [john-templeton-global-investing](skills/john-templeton-global-investing/SKILL.en.md) | John Templeton | Global contrarian investing |
 | [chen-guangming-value-investing](skills/chen-guangming-value-investing/SKILL.en.md) | Chen Guangming | Value investing, contrarianism |
+| [jesse-livermore-trading](skills/jesse-livermore-trading/SKILL.en.md) | Jesse Livermore | Trend trading, stop losses |
+| [andre-kostolany-investing](skills/andre-kostolany-investing/SKILL.en.md) | André Kostolany | Investment psychology |
+| [feng-liu-weak-system](skills/feng-liu-weak-system/SKILL.en.md) | Feng Liu | Weak player system, payoff odds |
 
-## Technology & Product (17)
+## Technology & Product (20)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -57,8 +64,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [mark-zuckerberg-platforms](skills/mark-zuckerberg-platforms/SKILL.en.md) | Mark Zuckerberg | Social platforms, long-term bets |
 | [larry-page-moonshots](skills/larry-page-moonshots/SKILL.en.md) | Larry Page | Moonshot thinking, search |
 | [zhou-hongyi-product-security](skills/zhou-hongyi-product-security/SKILL.en.md) | Zhou Hongyi | Product, security thinking |
+| [demis-hassabis-ai-research](skills/demis-hassabis-ai-research/SKILL.en.md) | Demis Hassabis | AI research |
+| [dario-amodei-ai-safety](skills/dario-amodei-ai-safety/SKILL.en.md) | Dario Amodei | AI safety, scaling |
+| [kai-fu-lee-ai-entrepreneurship](skills/kai-fu-lee-ai-entrepreneurship/SKILL.en.md) | Kai-Fu Lee | AI entrepreneurship, youth growth |
 
-## Business & Operations (16)
+## Business & Operations (21)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -78,8 +88,13 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [zong-qinghou-beverage-channel](skills/zong-qinghou-beverage-channel/SKILL.en.md) | Zong Qinghou | Beverage channels, industry |
 | [andrew-carnegie-steel-philanthropy](skills/andrew-carnegie-steel-philanthropy/SKILL.en.md) | Andrew Carnegie | Steel, philanthropy |
 | [oprah-winfrey-media-empathy](skills/oprah-winfrey-media-empathy/SKILL.en.md) | Oprah Winfrey | Media, empathy |
+| [liu-chuanzhi-management](skills/liu-chuanzhi-management/SKILL.en.md) | Liu Chuanzhi | Team, strategy, leadership |
+| [shi-yuzhu-marketing-comeback](skills/shi-yuzhu-marketing-comeback/SKILL.en.md) | Shi Yuzhu | Marketing, comebacks |
+| [chu-shijian-late-entrepreneurship](skills/chu-shijian-late-entrepreneurship/SKILL.en.md) | Chu Shijian | Late-life entrepreneurship, quality |
+| [richard-branson-brand-adventure](skills/richard-branson-brand-adventure/SKILL.en.md) | Richard Branson | Brand, adventure |
+| [tony-hsieh-culture-service](skills/tony-hsieh-culture-service/SKILL.en.md) | Tony Hsieh | Culture, customer service |
 
-## Classical Thought (16)
+## Classical Thought (19)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -99,8 +114,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [han-feizi-law-governance](skills/han-feizi-law-governance/SKILL.en.md) | Han Feizi | Law, organizational governance |
 | [sima-qian-history](skills/sima-qian-history/SKILL.en.md) | Sima Qian | History, record-keeping |
 | [plato-ideal-forms](skills/plato-ideal-forms/SKILL.en.md) | Plato | Forms, the ideal state |
+| [xunzi-ritual-learning](skills/xunzi-ritual-learning/SKILL.en.md) | Xunzi | Ritual, law, learning |
+| [descartes-method](skills/descartes-method/SKILL.en.md) | Descartes | Method, doubt |
+| [kant-categorical-imperative](skills/kant-categorical-imperative/SKILL.en.md) | Kant | Categorical imperative, critique of reason |
 
-## Science, Creation & Learning (13)
+## Science, Creation & Learning (16)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -117,8 +135,11 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [qian-xuesen-systems-engineering](skills/qian-xuesen-systems-engineering/SKILL.en.md) | Qian Xuesen | Systems engineering |
 | [yuan-longping-hybrid-rice](skills/yuan-longping-hybrid-rice/SKILL.en.md) | Yuan Longping | Hybrid rice, practical work |
 | [hayao-miyazaki-animation](skills/hayao-miyazaki-animation/SKILL.en.md) | Hayao Miyazaki | Animation, craftsmanship |
+| [tu-youyou-artemisinin](skills/tu-youyou-artemisinin/SKILL.en.md) | Tu Youyou | Artemisinin, persistence |
+| [stephen-hawking-cosmos](skills/stephen-hawking-cosmos/SKILL.en.md) | Stephen Hawking | Cosmos, adversity |
+| [chien-shiung-wu-experimental-physics](skills/chien-shiung-wu-experimental-physics/SKILL.en.md) | Chien-Shiung Wu | Experimental physics |
 
-## Decisions, Life & Self-Improvement (5)
+## Decisions, Life & Self-Improvement (8)
 
 | Skill | Distilled from | Use it for |
 |---|---|---|
@@ -127,6 +148,9 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.en.md) | Daniel Kahneman | Decisions, cognitive bias |
 | [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.en.md) | Nassim Taleb | Antifragility, risk |
 | [kobe-bryant-mamba](skills/kobe-bryant-mamba/SKILL.en.md) | Kobe Bryant | Mamba mentality, extreme training |
+| [michael-jordan-competitiveness](skills/michael-jordan-competitiveness/SKILL.en.md) | Michael Jordan | Competitiveness, leadership |
+| [haruki-murakami-writing-life](skills/haruki-murakami-writing-life/SKILL.en.md) | Haruki Murakami | Writing, disciplined life |
+| [lang-ping-volleyball-coaching](skills/lang-ping-volleyball-coaching/SKILL.en.md) | Lang Ping | Team rebuilding, big-game preparation |
 
 Chinese versions live next to each English file as `SKILL.md`.
 

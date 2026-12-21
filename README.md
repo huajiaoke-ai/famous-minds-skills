@@ -2,7 +2,11 @@
 
 中文 · [English](README.en.md)
 
-把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **83 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
+[![GitHub stars](https://img.shields.io/github/stars/chinallj88/famous-minds-skills?style=social)](https://github.com/chinallj88/famous-minds-skills/stargazers) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+如果这个库对你有用，欢迎点一个 ⭐ Star 支持，也欢迎提 Issue 推荐下一位名人、或 PR 新增 Skill。
+
+把中外名人的公开思想、决策方法和工作习惯，蒸馏成 AI Agent 可以直接调用的 `SKILL.md`。目前共 **103 个 Skill**（含 1 个蒸馏器），每个都有中文版与英文版，按领域分类如下。
 
 这不是名人扮演，也不是语录合集。每个 Skill 只保留三样东西：
 
@@ -16,7 +20,7 @@
 |---|---|---|
 | [person-distiller](skills/person-distiller/SKILL.md) | 蒸馏器 | 把任何公开人物蒸馏成新 Skill |
 
-## 财经投资（15）
+## 财经投资（18）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -35,8 +39,11 @@
 | [benjamin-graham-value-investing](skills/benjamin-graham-value-investing/SKILL.md) | Benjamin Graham | 价值投资奠基、安全边际 |
 | [john-templeton-global-investing](skills/john-templeton-global-investing/SKILL.md) | John Templeton | 全球逆向投资 |
 | [chen-guangming-value-investing](skills/chen-guangming-value-investing/SKILL.md) | 陈光明 | 价值投资、逆向 |
+| [jesse-livermore-trading](skills/jesse-livermore-trading/SKILL.md) | Jesse Livermore | 趋势交易、止损 |
+| [andre-kostolany-investing](skills/andre-kostolany-investing/SKILL.md) | André Kostolany | 投资心理学 |
+| [feng-liu-weak-system](skills/feng-liu-weak-system/SKILL.md) | 冯柳 | 弱者体系、赔率优先 |
 
-## 科技与产品（17）
+## 科技与产品（20）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -57,8 +64,11 @@
 | [mark-zuckerberg-platforms](skills/mark-zuckerberg-platforms/SKILL.md) | Mark Zuckerberg | 社交平台、长期押注 |
 | [larry-page-moonshots](skills/larry-page-moonshots/SKILL.md) | Larry Page | 登月思维、搜索 |
 | [zhou-hongyi-product-security](skills/zhou-hongyi-product-security/SKILL.md) | 周鸿祎 | 产品、安全思维 |
+| [demis-hassabis-ai-research](skills/demis-hassabis-ai-research/SKILL.md) | Demis Hassabis | AI 科研 |
+| [dario-amodei-ai-safety](skills/dario-amodei-ai-safety/SKILL.md) | Dario Amodei | AI 安全、规模 |
+| [kai-fu-lee-ai-entrepreneurship](skills/kai-fu-lee-ai-entrepreneurship/SKILL.md) | 李开复 | AI 创业、青年成长 |
 
-## 商业与经营（16）
+## 商业与经营（21）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -78,8 +88,13 @@
 | [zong-qinghou-beverage-channel](skills/zong-qinghou-beverage-channel/SKILL.md) | 宗庆后 | 饮料渠道、实业 |
 | [andrew-carnegie-steel-philanthropy](skills/andrew-carnegie-steel-philanthropy/SKILL.md) | Andrew Carnegie | 钢铁、慈善 |
 | [oprah-winfrey-media-empathy](skills/oprah-winfrey-media-empathy/SKILL.md) | Oprah Winfrey | 媒体、共情 |
+| [liu-chuanzhi-management](skills/liu-chuanzhi-management/SKILL.md) | 柳传志 | 搭班子、定战略、带队伍 |
+| [shi-yuzhu-marketing-comeback](skills/shi-yuzhu-marketing-comeback/SKILL.md) | 史玉柱 | 营销、东山再起 |
+| [chu-shijian-late-entrepreneurship](skills/chu-shijian-late-entrepreneurship/SKILL.md) | 褚时健 | 晚年创业、品质 |
+| [richard-branson-brand-adventure](skills/richard-branson-brand-adventure/SKILL.md) | Richard Branson | 品牌、冒险 |
+| [tony-hsieh-culture-service](skills/tony-hsieh-culture-service/SKILL.md) | Tony Hsieh | 文化、客户服务 |
 
-## 古典思想（16）
+## 古典思想（19）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -99,8 +114,11 @@
 | [han-feizi-law-governance](skills/han-feizi-law-governance/SKILL.md) | 韩非子 | 法治、组织治理 |
 | [sima-qian-history](skills/sima-qian-history/SKILL.md) | 司马迁 | 史学、记录 |
 | [plato-ideal-forms](skills/plato-ideal-forms/SKILL.md) | 柏拉图 | 理念、理想国 |
+| [xunzi-ritual-learning](skills/xunzi-ritual-learning/SKILL.md) | 荀子 | 礼法、劝学 |
+| [descartes-method](skills/descartes-method/SKILL.md) | Descartes | 方法论、怀疑 |
+| [kant-categorical-imperative](skills/kant-categorical-imperative/SKILL.md) | Kant | 道德律、理性批判 |
 
-## 科学、创造与学习（13）
+## 科学、创造与学习（16）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -117,8 +135,11 @@
 | [qian-xuesen-systems-engineering](skills/qian-xuesen-systems-engineering/SKILL.md) | 钱学森 | 系统工程 |
 | [yuan-longping-hybrid-rice](skills/yuan-longping-hybrid-rice/SKILL.md) | 袁隆平 | 杂交水稻、实干 |
 | [hayao-miyazaki-animation](skills/hayao-miyazaki-animation/SKILL.md) | 宫崎骏 | 动画、匠人精神 |
+| [tu-youyou-artemisinin](skills/tu-youyou-artemisinin/SKILL.md) | 屠呦呦 | 青蒿素、坚持 |
+| [stephen-hawking-cosmos](skills/stephen-hawking-cosmos/SKILL.md) | Stephen Hawking | 宇宙、逆境 |
+| [chien-shiung-wu-experimental-physics](skills/chien-shiung-wu-experimental-physics/SKILL.md) | 吴健雄 | 实验物理 |
 
-## 决策、人生与自我提升（5）
+## 决策、人生与自我提升（8）
 
 | Skill | 蒸馏对象 | 适合解决的问题 |
 |---|---|---|
@@ -127,6 +148,9 @@
 | [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.md) | Daniel Kahneman | 决策、认知偏见 |
 | [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.md) | Nassim Taleb | 反脆弱、风险 |
 | [kobe-bryant-mamba](skills/kobe-bryant-mamba/SKILL.md) | Kobe Bryant | 曼巴精神、极致训练 |
+| [michael-jordan-competitiveness](skills/michael-jordan-competitiveness/SKILL.md) | Michael Jordan | 竞争、领导 |
+| [haruki-murakami-writing-life](skills/haruki-murakami-writing-life/SKILL.md) | 村上春树 | 写作、自律生活 |
+| [lang-ping-volleyball-coaching](skills/lang-ping-volleyball-coaching/SKILL.md) | 郎平 | 团队重建、大赛备战 |
 
 每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
 
