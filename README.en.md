@@ -37,6 +37,26 @@ This is not celebrity role-play and not a quote collection. Each skill keeps onl
 | [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.en.md) | Bruce Lee | Adaptability, self-expression |
 | [lei-jun-product-value](skills/lei-jun-product-value/SKILL.en.md) | Lei Jun | Value for money, word of mouth |
 | [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.en.md) | Sun Tzu | Competitive strategy |
+| [jensen-huang-accelerated-computing](skills/jensen-huang-accelerated-computing/SKILL.en.md) | Jensen Huang | Accelerated computing, AI platforms |
+| [bill-gates-software-systems](skills/bill-gates-software-systems/SKILL.en.md) | Bill Gates | Software platforms, systems philanthropy |
+| [richard-feynman-learning](skills/richard-feynman-learning/SKILL.en.md) | Richard Feynman | Learning, Feynman technique |
+| [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.en.md) | Daniel Kahneman | Decisions, cognitive bias |
+| [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.en.md) | Nassim Taleb | Antifragility, risk |
+| [marie-curie-scientific-focus](skills/marie-curie-scientific-focus/SKILL.en.md) | Marie Curie | Scientific focus |
+| [nikola-tesla-invention](skills/nikola-tesla-invention/SKILL.en.md) | Nikola Tesla | Invention, systems thinking |
+| [walt-disney-story-experience](skills/walt-disney-story-experience/SKILL.en.md) | Walt Disney | Story, experience |
+| [sam-walton-retail](skills/sam-walton-retail/SKILL.en.md) | Sam Walton | Retail, cost discipline |
+| [howard-marks-market-cycles](skills/howard-marks-market-cycles/SKILL.en.md) | Howard Marks | Cycles, second-level thinking |
+| [confucius-self-cultivation](skills/confucius-self-cultivation/SKILL.en.md) | Confucius | Self-cultivation, education |
+| [laozi-wu-wei](skills/laozi-wu-wei/SKILL.en.md) | Laozi | Wu wei, softness over hardness |
+| [zhuge-liang-strategy-org](skills/zhuge-liang-strategy-org/SKILL.en.md) | Zhuge Liang | Strategy, organization |
+| [su-shi-resilience](skills/su-shi-resilience/SKILL.en.md) | Su Shi | Resilience, open-mindedness |
+| [fan-li-business-retreat](skills/fan-li-business-retreat/SKILL.en.md) | Fan Li | Business, advance and retreat |
+| [pony-ma-product-connection](skills/pony-ma-product-connection/SKILL.en.md) | Pony Ma | Product, connection |
+| [wang-xing-long-term](skills/wang-xing-long-term/SKILL.en.md) | Wang Xing | Long-term, infinite games |
+| [richard-liu-supply-chain](skills/richard-liu-supply-chain/SKILL.en.md) | Richard Liu | Supply chain, cost-efficiency-experience |
+| [dong-mingzhu-manufacturing](skills/dong-mingzhu-manufacturing/SKILL.en.md) | Dong Mingzhu | Manufacturing, quality |
+| [cao-dewang-industry-focus](skills/cao-dewang-industry-focus/SKILL.en.md) | Cao Dewang | Industry, focus |
 
 Chinese versions live next to each English file as `SKILL.md`.
 

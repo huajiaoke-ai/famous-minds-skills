@@ -37,6 +37,26 @@
 | [bruce-lee-adaptability](skills/bruce-lee-adaptability/SKILL.md) | 李小龙 | 适应、自我表达 |
 | [lei-jun-product-value](skills/lei-jun-product-value/SKILL.md) | 雷军 | 性价比、用户口碑 |
 | [sun-tzu-strategy](skills/sun-tzu-strategy/SKILL.md) | 孙子 | 竞争策略、知己知彼 |
+| [jensen-huang-accelerated-computing](skills/jensen-huang-accelerated-computing/SKILL.md) | 黄仁勋 | 加速计算、AI 平台 |
+| [bill-gates-software-systems](skills/bill-gates-software-systems/SKILL.md) | Bill Gates | 软件平台、系统性慈善 |
+| [richard-feynman-learning](skills/richard-feynman-learning/SKILL.md) | Richard Feynman | 学习、费曼技巧 |
+| [daniel-kahneman-decision-bias](skills/daniel-kahneman-decision-bias/SKILL.md) | Daniel Kahneman | 决策、认知偏见 |
+| [nassim-taleb-antifragility](skills/nassim-taleb-antifragility/SKILL.md) | Nassim Taleb | 反脆弱、风险 |
+| [marie-curie-scientific-focus](skills/marie-curie-scientific-focus/SKILL.md) | Marie Curie | 科学专注 |
+| [nikola-tesla-invention](skills/nikola-tesla-invention/SKILL.md) | Nikola Tesla | 发明、系统思维 |
+| [walt-disney-story-experience](skills/walt-disney-story-experience/SKILL.md) | Walt Disney | 故事、体验 |
+| [sam-walton-retail](skills/sam-walton-retail/SKILL.md) | Sam Walton | 零售、成本 |
+| [howard-marks-market-cycles](skills/howard-marks-market-cycles/SKILL.md) | Howard Marks | 周期、第二层思维 |
+| [confucius-self-cultivation](skills/confucius-self-cultivation/SKILL.md) | 孔子 | 修身、教育 |
+| [laozi-wu-wei](skills/laozi-wu-wei/SKILL.md) | 老子 | 无为、以柔克刚 |
+| [zhuge-liang-strategy-org](skills/zhuge-liang-strategy-org/SKILL.md) | 诸葛亮 | 谋略、组织 |
+| [su-shi-resilience](skills/su-shi-resilience/SKILL.md) | 苏轼 | 逆境、豁达 |
+| [fan-li-business-retreat](skills/fan-li-business-retreat/SKILL.md) | 范蠡 | 商业、进退 |
+| [pony-ma-product-connection](skills/pony-ma-product-connection/SKILL.md) | 马化腾 | 产品、连接 |
+| [wang-xing-long-term](skills/wang-xing-long-term/SKILL.md) | 王兴 | 长期、无限游戏 |
+| [richard-liu-supply-chain](skills/richard-liu-supply-chain/SKILL.md) | 刘强东 | 供应链、成本效率体验 |
+| [dong-mingzhu-manufacturing](skills/dong-mingzhu-manufacturing/SKILL.md) | 董明珠 | 制造、品质 |
+| [cao-dewang-industry-focus](skills/cao-dewang-industry-focus/SKILL.md) | 曹德旺 | 实业、专注 |
 
 每个 Skill 都有英文版，位于同目录 `SKILL.en.md`；英文总览见 [README.en.md](README.en.md)。
 
