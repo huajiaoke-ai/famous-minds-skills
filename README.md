@@ -16,6 +16,7 @@
   <img alt="Skills" src="https://img.shields.io/badge/skills-103-brightgreen">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-orange"></a>
+  <a href="https://cultofclaude.com/skills/huajiaoke-ai-famous-minds-skills-charlie-munger-mental-models/"><img alt="Listed on Cult of Claude" src="https://cultofclaude.com/badge/listed.svg"></a>
 </p>
 
 <p align="center">
